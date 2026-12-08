@@ -5,4 +5,3 @@ minimumReleaseAgeExclude:
   # purpose; exempt them by pattern instead of re-listing every package per
   # bump. Other @deepseek-ai libraries (cordis, cosmokit, schemastery) stay gated.
   - '@deepseek-ai/dsh-*'
-  - anser@2.4.0
